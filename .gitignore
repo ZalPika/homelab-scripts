@@ -1,0 +1,36 @@
+# Secrets and credentials
+*.key
+*.pem
+*.env
+secrets/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+._*
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Personal configuration
+config.local
+.env
+*.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Test files
+test/
+temp/
+tmp/
